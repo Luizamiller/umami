@@ -197,3 +197,4 @@ Para usar o Claude, copie `backend/.env.example` para `backend/.env` e preencha 
 
 ---
 Autora: **Luiza Miller** · [LinkedIn](https://linkedin.com/in/luiza-miller)
+
